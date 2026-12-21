@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.18)
+project(cuda_parallel_reduction LANGUAGES CXX CUDA)
+set(CMAKE_CUDA_STANDARD 14)
+add_executable(cuda_parallel_reduction reduction.cu)
+set_target_properties(cuda_parallel_reduction PROPERTIES CUDA_ARCHITECTURES native)
